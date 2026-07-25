@@ -1,0 +1,24 @@
+backend:
+  name: github
+  repo: YOURNAME/myflora
+  branch: main
+
+media_folder: "photos"
+public_folder: "/photos"
+
+collections:
+  - name: "species"
+    label: "種"
+
+    folder: "species"
+
+    create: true
+
+    slug: "{{slug}}"
+
+    fields:
+      - {label: "学名", name: "title", widget: "string"}
+
+      - {label: "和名", name: "japanese_name", widget: "string"}
+
+      - {label: "説明", name: "body", widget: "markdown"}
