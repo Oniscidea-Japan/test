@@ -1,9 +1,9 @@
 backend:
-  name: github
-  repo: Oniscidea-Japan/test
+  name: git-gateway
   branch: main
 
 media_folder: "photos"
+public_folder: "/photos"
 
 collections:
   - name: "species"
